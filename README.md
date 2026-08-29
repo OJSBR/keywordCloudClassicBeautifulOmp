@@ -1,10 +1,10 @@
 # Keyword Cloud (Classic · Beautiful) — OMP plugin
 
 [![OMP](https://img.shields.io/badge/OMP-3.5-brightgreen)](https://pkp.sfu.ca/omp/)
-[![Version](https://img.shields.io/badge/version-1.0.2.0-blue)](version.xml)
+[![Version](https://img.shields.io/badge/version-1.0.2.1-blue)](version.xml)
 [![License](https://img.shields.io/badge/license-GPL--3.0-lightgrey)](LICENSE)
 
-**⬇️ Install package:** [OMP 3.5](https://github.com/OJSBR/keywordCloudClassicBeautifulOmp/releases/download/1.0.2.0-omp3.5/keywordCloudClassicBeautiful-1.0.2.0-omp3.5.tar.gz) — or browse all [Releases](../../releases).
+**⬇️ Install package:** [OMP 3.5](https://github.com/OJSBR/keywordCloudClassicBeautifulOmp/releases/download/1.0.2.1/keywordCloudClassicBeautiful-1.0.2.1.tar.gz) — or browse all [Releases](../../releases).
 
 A **block plugin** for **Open Monograph Press (OMP)** that renders a **real, packed keyword
 cloud** in the sidebar — where each keyword is **sized and coloured by how often it is used**
@@ -28,7 +28,7 @@ bundled library — no external CDN**, so it can never break from a remote libra
 
 | OMP version | Branch | Plugin release |
 |-------------|--------|----------------|
-| OMP 3.5.x   | [`stable-3_5_0`](../../tree/stable-3_5_0) *(default)* | 1.0.2.0 |
+| OMP 3.5.x   | [`stable-3_5_0`](../../tree/stable-3_5_0) *(default)* | 1.0.2.1 |
 
 **Looking for the OJS edition?** It lives in its own repository,
 [OJSBR/keywordCloudClassicBeautiful](https://github.com/OJSBR/keywordCloudClassicBeautiful)
@@ -172,7 +172,7 @@ remota.
 
 | Versão do OMP | Branch | Release do plugin |
 |---------------|--------|-------------------|
-| OMP 3.5.x     | [`stable-3_5_0`](../../tree/stable-3_5_0) *(padrão)* | 1.0.2.0 |
+| OMP 3.5.x     | [`stable-3_5_0`](../../tree/stable-3_5_0) *(padrão)* | 1.0.2.1 |
 
 **Procurando a versão de OJS?** Ela tem repositório próprio,
 [OJSBR/keywordCloudClassicBeautiful](https://github.com/OJSBR/keywordCloudClassicBeautiful)
